@@ -1,0 +1,1 @@
+import os, re;os.chdir(os.environ.get('MAKEFUN_INPUT_DIR','/input'));n= os.listdir()[0];print(sum(map(int, re.findall(r'took=(\d+)ms', open(n).read()))), file=open(os.environ.get('MAKEFUN_OUTPUT_DIR','/output') +'/'+n[:-2] +'out','w'))
